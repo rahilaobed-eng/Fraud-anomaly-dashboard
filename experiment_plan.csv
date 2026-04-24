@@ -1,0 +1,5 @@
+control,description,metric
+OTP for COD Orders,verify high-value COD orders,RTO Rate
+Coupon Limit,limit coupon usage per device/pincode,Coupon Abuse Rate
+Payment Failure Block,block repeated failures,Payment Failure Rate
+Manual Review,review high-risk orders,Fraud Loss
